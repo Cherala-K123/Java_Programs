@@ -1,0 +1,185 @@
+package Lab;
+// Student program
+public class Assesment1 {
+    String studentName;
+    String collegeName;
+    int studentID;
+    void Succesful() {
+        System.out.println(Student deatails:\n ID:"+studentID+"  CollegeName: " +collegeName+ "   Studentname:  "+studentName);
+        	System.out.println("Test is Successful");
+            }
+
+    public static void main(String[] args) 
+    {
+    	Assesment1 s1 = new Assesment1();
+        s1.studentName = "Priya Sharma";
+        s1.collegeName = "Sridevi College";
+        s1.studentID = 1023;
+        s1.Succesful();
+    
+}
+}
+// Assessment 2
+	// employee Program
+public class Employee {
+    int id;
+    int age;
+    String name;
+    boolean isPermanent;
+    
+    void getDetails() {
+    	System.out.println("Employee Details:");
+        System.out.println("ID: " + id);
+        System.out.println("Name: " +name);
+        System.out.println("Age: " +age);
+        System.out.println("Permanent Employee: " +isPermanent);
+    }
+    
+    void getValues() {
+    	  System.out.println("Successfully started");
+    	
+    }
+
+    public static void main(String[] args) {
+        Employee emp = new Employee();
+        emp.id = 2022;
+        emp.name = "Saanvi";
+        emp.isPermanent = true;
+        emp.getDetails();
+        emp.getValues();
+       
+    }
+}
+//Assesment 3
+//Person program
+public class Person {
+    String name = "Ravi Kumar";
+    int age = 32;
+    int salary = 65000;
+
+    public static void main(String[] args) {
+        Person p1 = new Person();
+
+        System.out.println("Person Details:");
+        System.out.println("Name: " + p1.name);
+        System.out.println("Age: " + p1.age);
+        System.out.println("Salary: " + p1.salary);
+        System.out.println("Test Successful");
+    }
+}
+
+LAb 2
+
+class Rectangle {
+    int length;
+    int width;
+
+    // Constructor
+    Rectangle(int length, int width) {
+        this.length = length;
+        this.width = width;
+    }
+
+    // Method to calculate area
+    int calculateArea() {
+        return length * width;
+    }
+}
+
+public class CompareRectangles {
+    public static void main(String[] args) {
+        // Create two rectangle objects
+        Rectangle rectangle1 = new Rectangle(10, 20);
+        Rectangle rectangle2 = new Rectangle(15, 10);
+
+        // Calculate areas
+        int area1 = rectangle1.calculateArea();
+        int area2 = rectangle2.calculateArea();
+
+        // Compare areas using relational operators
+        if (area1 > area2) {
+            System.out.println("Rectangle1 > Rectangle2");
+        } else if (area1 < area2) {
+            System.out.println("Rectangle1 < Rectangle2");
+        } else {
+            System.out.println("They are equal");
+        }
+
+        // Display areas
+        System.out.println("Area of Rectangle1: " + area1);
+        System.out.println("Area of Rectangle2: " + area2);
+    }
+}
+🏦 Assignment 2: Bank Account Program (with Ternary Operator)
+java
+Copy code
+// Assignment 2: Bank Account and Transactions
+class BankAccount {
+    private String accountHolderName;
+    private int accountNumber;
+    private int balance;
+
+    // Constructor
+    public BankAccount(String accountHolderName, int accountNumber, int balance) {
+        this.accountHolderName = accountHolderName;
+        this.accountNumber = accountNumber;
+        this.balance = balance;
+    }
+
+    // Getters and Setters
+    public String getAccountHolderName() {
+        return accountHolderName;
+    }
+
+    public int getAccountNumber() {
+        return accountNumber;
+    }
+
+    public int getBalance() {
+        return balance;
+    }
+
+    public void setBalance(int balance) {
+        this.balance = balance;
+    }
+
+    // Deposit method
+    public void deposit(int amount) {
+        balance += amount;
+        System.out.println("Deposited: " + amount);
+    }
+
+    // Withdraw method
+    public void withdraw(int amount) {
+        if (amount <= balance) {
+            balance -= amount;
+            System.out.println("Withdrawn: " + amount);
+        } else {
+            System.out.println("Insufficient balance!");
+        }
+    }
+}
+
+public class BankDemo {
+    public static void main(String[] args) {
+        // Create a bank account
+        BankAccount acc1 = new BankAccount("Rahul Sharma", 12345, 6000);
+
+        // Perform transactions
+        acc1.deposit(2000);
+        acc1.withdraw(3500);
+
+        // Get current balance
+        int currentBalance = acc1.getBalance();
+        System.out.println("Current Balance: " + currentBalance);
+
+        // Conditional (ternary) operator for minimum balance check
+        String status = (currentBalance >= 5000)
+                ? "Minimum Balance Maintained"
+                : "Minimum Balance not Maintained";
+
+        // Display result
+        System.out.println("Status: " + status);
+    }
+}
+
